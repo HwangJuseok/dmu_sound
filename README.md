@@ -1,50 +1,61 @@
-# dmu_sound 🎧
+<div align="center">
 
 ![dmu_sound Banner](https://capsule-render.vercel.app/api?type=waving&color=0:89CFF0,100:FFB6C1&height=300&section=header&text=dmu_sound&fontSize=70&fontColor=FFFFFF)
 
-## 프로젝트 개요
+# 🎧 dmu_sound
+
+### 음악·흥얼거림을 인식해 YouTube 영상과 Spotify 트랙을 추천하는 웹 서비스 (팀 프로젝트)
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![ACRCloud](https://img.shields.io/badge/ACRCloud-000000?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+</div>
+
+---
+
+## 📖 목차
+
+- [1. 프로젝트 심층 소개 (Overview)](#-1-프로젝트-심층-소개-overview)
+- [2. 사용 기술 및 라이브러리 (Tech Stack & Dependencies)](#-2-사용-기술-및-라이브러리-tech-stack--dependencies)
+- [3. 핵심 기능 및 상세 로직 (Key Features & Logic)](#️-3-핵심-기능-및-상세-로직-key-features--logic)
+- [4. 프로젝트 구조 및 파일 설명 (Directory Structure)](#-4-프로젝트-구조-및-파일-설명-directory-structure)
+- [5. 팀 구성 (Team)](#-5-팀-구성-team)
+
+---
+
+## 🔍 1. 프로젝트 심층 소개 (Overview)
+
+### 1-1. 프로젝트 개요
 
 사용자의 주변 음악이나 흥얼거림을 인식하여, 해당 음악 정보를 기반으로 YouTube 영상 및 Spotify 트랙을 제공하는 웹 애플리케이션입니다.
 ![프로젝트 개요](./images/1.png)
 
----
+### 1-2. 경쟁분석
 
-## 경쟁분석
 ![경쟁분석](./images/2.png)
 
----
+### 1-3. 프로젝트 목표
 
-## 프로젝트 목표
 ![프로젝트 목표](./images/3.png)
 
----
+### 1-4. 시스템 구성도
 
-## 시스템 구성도
 ![시스템 구성도](./images/5.png)
 
-## ERD
+### 1-5. ERD
+
 ![ERD 다이어그램](./images/6.png)
 
----
+### 1-6. 전체 아키텍처
 
-## Dmu_sound 전체 아키텍처
 ![dmu_sound 전체 아키텍처](./images/7.png)
 
 ---
 
-## 팀 멤버 소개
-
-| **이름** | **역할** |
-|:--------:|:--------:|
-| 권현우 | 앱 기능, 백엔드, DB담당 |
-| 황주석 | 프론트엔드(React), UI 설계, 발표 준비 |
-| 신동욱 | 백엔드(Spring) |
-| 정지훈 | 프론트엔드(React) |
-| 김경환 | 프로젝트 기획, DB 초기 설계, 회의 진행 및 역할 분배, 기능 병합 |
-
----
-
-## 개발 환경
+## 🧰 2. 사용 기술 및 라이브러리 (Tech Stack & Dependencies)
 
 Frontend:
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
@@ -75,7 +86,7 @@ Database:
 
 ---
 
-## 주요 기능
+## ⚙️ 3. 핵심 기능 및 상세 로직 (Key Features & Logic)
 
 - 🎙️ **음악 인식**: ACRCloud API를 활용하여 주변 음악 및 사용자 흥얼거림 인식
 - 🔍 **관련영상 추천**: 음악의 뮤직비디오 및 커버곡 영상 추천
@@ -84,7 +95,7 @@ Database:
 
 ---
 
-## 프로젝트 구조
+## 📁 4. 프로젝트 구조 및 파일 설명 (Directory Structure)
 
 ```
 dmu_sound/
@@ -123,3 +134,23 @@ dmu_sound/
 ├── pom.xml                # Maven 설정 파일
 └── README.md              # 프로젝트 설명서
 ```
+
+---
+
+## 👥 5. 팀 구성 (Team)
+
+| **이름** | **역할** |
+|:--------:|:--------:|
+| 권현우 | 앱 기능, 백엔드, DB담당 |
+| 황주석 | 프론트엔드(React), UI 설계, 발표 준비 |
+| 신동욱 | 백엔드(Spring) |
+| 정지훈 | 프론트엔드(React) |
+| 김경환 | 프로젝트 기획, DB 초기 설계, 회의 진행 및 역할 분배, 기능 병합 |
+
+---
+
+<div align="center">
+
+<sub>Made by <a href="https://github.com/HwangJuseok">황주석 (HwangJuseok)</a> · <a href="https://github.com/HwangJuseok?tab=repositories">다른 프로젝트 보기</a></sub>
+
+</div>
